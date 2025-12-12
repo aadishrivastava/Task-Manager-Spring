@@ -1,187 +1,171 @@
-# Task Management Web Application
+**📝 Task Management System**
 
-This is a comprehensive task management system that empowers users to efficiently organize their tasks. This full-stack application combines the robustness of Spring Boot on the backend, the responsiveness of React.js on the frontend, and the reliability of MySQL as the database.
-
-## Features 
-### User Authentication 
-Users can register and log in to access the system securely.
-Authentication ensures that only authorized users can perform operations.
-
-### Task Operations 
-
-- **Add Tasks :** Users can effortlessly add new tasks to the system.
-- **View Tasks  :** A user-friendly interface displays all tasks for quick and easy reference.
-- **Edit Tasks :** Users have the flexibility to modify task details as needed.
-- **Delete Tasks  :** Unwanted tasks can be removed to keep the task list organized.
-- **Mark as Complete :** Users can mark tasks as complete for effective progress tracking.
+A full-stack Task Management System built using Java Spring Boot, React.js, and MySQL.
+It provides an efficient way to create, update, delete, and manage tasks with a clean UI and robust backend architecture.
 
 
-## Tech Stack 
-**Client:** React, ViteJS, BootStrap
-**Server:** Java, Spring Boot
-**Database:** MySQL
+**🚀 Features**
 
-## Architecture
-The Task Management System follows a client-server architecture, with a backend built using Java and Spring Boot serving as the server-side application. The frontend is developed using React, providing a user-friendly interface for interacting with the system. MySQL is used as the database to store task-related data.
+✅ Backend (Spring Boot)
 
-## Modules
-- Backend: Contains the Java and Spring Boot application responsible for handling business logic and database operations.
-- Frontend: Includes the React application responsible for providing a user interface for interacting with the system.
-- Database: Contains the MySQL database schema and scripts for creating and managing the database.
+RESTful API for all task operations
 
-## Project Setup
-## Backend Setup
-- Clone the repository.
-- Navigate to the backend directory.
-- Configure the MySQL database connection in application.properties.
-- Run the Spring Boot application using your IDE or the command line.
-## Frontend Setup
-- Navigate to the frontend directory.
-- Install dependencies using npm install.
-- Start the React application using npm run dev.
- ## Database Setup
-- Create a MySQL database.
-- Execute the database schema script provided in the database directory to create the necessary tables.
-- Update the database connection details in the backend application properties.
+CRUD functionality
 
-## API Endpoints Documentation
+MySQL database integration
 
-### 1. Create Task
+JPA/Hibernate for ORM
 
-- **Endpoint:** `POST http://localhost:8080/api/v1/tasks/user/1`
-- **Description:** Creates a new task for the specified user.
-- **Request Body:**
-  ```json
-  {
-    "task": "go to swim",
-    "details": "go to swim"
-  }
- - **Response Body:**
-   ```json
-   {
-    "message": "Task Saved",
-   "data": {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-        }
-      }
-   }
+Layered architecture (Controller → Service → Repository)
+
+Handles validation & exceptions
+
+✅ Frontend (React)
+
+Interactive UI for managing tasks
+
+Add / Edit / Delete tasks
+
+Real-time UI updates
+
+Responsive design
+
+✅ Other Highlights
+
+Modular code structure
+
+Easy to deploy and extend
+
+Suitable for production-level learning projects
 
 
-### 2. Get Task by ID
-- **Endpoint**: GET- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Retrieves a task by its ID.
-- Response Body:
-```json
-{
-  "message": "Found task",
-  "data": {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
-}
+**🛠️ Tech Stack**
+
+Frontend
+
+React.js
+
+Axios
+
+HTML / CSS / JavaScript
+
+Backend
+
+Java 17+
+
+Spring Boot
+
+Spring MVC
+
+Spring Data JPA
+
+Database
+
+MySQL 8+
 
 
-```
-### 3. Get All Tasks for User
-- **Endpoint**: GET- `http://localhost:8080/api/v1/tasks/user/1`
-- **Description**: Retrieves all tasks for the specified user.
-- Response Body:
-```json
+**🏗️ Project Architecture**
 
-[
-  {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  },
-  {
-    "id": 2,
-    "task": "play cricket",
-    "details": "play cricket",
-    "completed": true,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
-]
+Frontend (React)
+      ↓ (HTTP Requests)
+Backend (Spring Boot)
+      ↓ (JPA/Hibernate)
+Database (MySQL)
 
-```
-### 4. Update Task
-- **Endpoint**: PUT- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Updates the details of a task.
-- Request Body:
-```json
 
-{
-  "task": "go to swim in the afternoon",
-  "details": "go to swim in the afternoon"
-}
-```
-- Response Body:
-```json
+**📦 Installation & Setup**
 
-{
-  "message": "Task updated!",
-  "data": {
-    "id": 1,
-    "task": "go to swim in the afternoon",
-    "details": "go to swim in the afternoon",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
-}
+1. Clone the repository
+   
+git clone https://github.com/your-username/task-management-system.git
 
-```
+cd task-management-system
 
-### 5. Delete Task
-- **Endpoint**: DELETE- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Deletes a task by its ID.
-- Response Body:
-```json
 
-{
-  "message": "Task deleted successfully"
-}
+**▶️ Backend Setup (Spring Boot)**
 
-```
----------------------------------------------------------------------------------------
-## video
-https://github.com/sandesh300/Task-Management-System/assets/92014891/f699a9a7-2f60-442c-8061-a076ad9dbfdb
+2. Configure MySQL
 
-## MySQL Database Snapshot -
-### Task 
-![image](https://github.com/sandesh300/Task-Management-System/assets/92014891/1aa8dfb3-2ece-4fef-b8f1-4ae84c543a25)
+Create a database:
 
-### User
-![image](https://github.com/sandesh300/Task-Management-System/assets/92014891/204a45c1-f436-4ac5-a6f4-3573b2121a5a)
+CREATE DATABASE task_management;
+
+Update your application.properties:
+
+spring.datasource.url=jdbc:mysql://localhost:3306/task_management
+
+spring.datasource.username=YOUR_USERNAME
+
+spring.datasource.password=YOUR_PASSWORD
+
+spring.jpa.hibernate.ddl-auto=update
+
+3. Run the backend
+   
+mvn spring-boot:run
+
+Backend runs at:
+
+http://localhost:8080
+
+
+**▶️ Frontend Setup (React)**
+
+4. Navigate to frontend folder
+
+cd frontend
+
+5. Install dependencies
+   
+npm install
+
+7. Run the React app
+   
+npm start
+
+Frontend runs at:
+
+http://localhost:3000
+
+
+**📚 API Endpoints (Sample)**
+
+Method	Endpoint	Description
+
+GET	/api/tasks	Get all tasks
+
+POST	/api/tasks	Create new task
+
+PUT	/api/tasks/{id}	Update task
+
+DELETE	/api/tasks/{id}	Delete task
+
+
+**💡 Future Enhancements**
+
+Add authentication (JWT)
+
+Add task categories & priority
+
+Add due dates & reminders
+
+Deploy on cloud (Netlify/Vercel)
+
+
+**👨‍💻 Author**
+
+Aadi Shrivastava
+📌 Java Developer | Full Stack Developer
+🔗 GitHub: https://github.com/aadishrivastava
+
+🔗 LinkedIn: https://linkedin.com/in/aadishrivastava
+
+
+**⭐ Support**
+
+If you like this project, consider giving it a star ⭐ on GitHub — it helps!
+
+
+**LICENSE**
+
+📝 This project is licensed under the MIT License – feel free to use, modify, and distribute it.
